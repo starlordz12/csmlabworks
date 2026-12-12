@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/csmlabworks-banner.svg" alt="CSM Labworks - Follow the clues. Challenge your thinking." width="100%">
+  <img src="assets/csmlabworks-banner.svg" alt="CSM Labworks — Follow the clues. Challenge your thinking." width="100%">
 </p>
 
 <p align="center">
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://csmlabworks.com"><strong>Explore CSM Labworks</strong></a> &nbsp;�&nbsp;
-  <a href="https://csmlabworks.com/handoff/">Play the Handoff</a> &nbsp;�&nbsp;
-  <a href="docs/ROADMAP.md">Product roadmap</a> &nbsp;�&nbsp;
+  <a href="https://csmlabworks.com"><strong>Explore CSM Labworks</strong></a> &nbsp;·&nbsp;
+  <a href="https://csmlabworks.com/handoff/">Play the Handoff</a> &nbsp;·&nbsp;
+  <a href="docs/ROADMAP.md">Product roadmap</a> &nbsp;·&nbsp;
   <a href="mailto:connor@csmlabworks.com">Contact</a>
 </p>
 
@@ -27,7 +27,7 @@
 
 A photograph can contain more than an image. A green status badge can contradict the record behind it. A message can look meaningless until you discover its rule.
 
-**CSM Labworks builds browser-based puzzle investigations around moments like these.** Players examine evidence, work through cryptographic clues, compare explanations, and connect technical discoveries to a fictional story. The goal is to make difficult ideas inviting enough to explore-and make the path to understanding part of the fun.
+**CSM Labworks builds browser-based puzzle investigations around moments like these.** Players examine evidence, work through cryptographic clues, compare explanations, and connect technical discoveries to a fictional story. The goal is to make difficult ideas inviting enough to explore—and make the path to understanding part of the fun.
 
 This repository is the public product showcase, architecture overview, and home of a standalone learning demo. The live investigations are already running on Cloudflare. Their production source, answer keys, and operational configuration are maintained separately.
 
@@ -38,7 +38,7 @@ This repository is the public product showcase, architecture overview, and home 
 | **[The 03:17 Handoff](https://csmlabworks.com/handoff/)** | An urgent hold order is marked delivered. The operator says it never arrived. A transfer is still scheduled. | Reconstructing timelines, searching records, decoding a cipher, and verifying a decision through independent readbacks. |
 | **[Dark Signal & The Second Exposure](https://csmlabworks.com/second-exposure)** | An eclipse photograph carries a trail that leads into a missing exposure, a recorded transmission, and an unusual ferry crossing. | Original-file inspection, pattern recognition, signal interpretation, and connecting evidence across several artifacts. |
 
-The Handoff is designed for **45-90 minutes of solo or cooperative play**. Both investigations run in a browser. The website also offers an optional, clearly marked opening walkthrough for the eclipse case.
+The Handoff is designed for **45–90 minutes of solo or cooperative play**. Both investigations run in a browser. The website also offers an optional, clearly marked opening walkthrough for the eclipse case.
 
 > **Availability:** the live website currently accepts US traffic. This is an intentional access policy; this public repository and its local demo can be explored independently.
 
@@ -61,7 +61,7 @@ These are design intentions and opportunities for practice, not claims of measur
 
 ## Already powered by Cloudflare
 
-Cloudflare is part of the working product today-not just a proposed hosting choice.
+Cloudflare is part of the working product today—not just a proposed hosting choice.
 
 | Service | Current role |
 | --- | --- |

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="480" viewBox="0 0 1400 480" role="img" aria-labelledby="title desc">
+<title id="title">CSM Labworks</title><desc id="desc">Follow the clues. Challenge your thinking. Cryptography, logic, and digital investigation.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111e28"/><stop offset="1" stop-color="#080d13"/></linearGradient><radialGradient id="halo"><stop offset=".6" stop-color="#b5eadc" stop-opacity="0"/><stop offset=".8" stop-color="#b5eadc" stop-opacity=".15"/><stop offset="1" stop-color="#b5eadc" stop-opacity="0"/></radialGradient><linearGradient id="rim" x2="1" y2="1"><stop stop-color="#e6c79d"/><stop offset=".48" stop-color="#b5eadc"/><stop offset="1" stop-color="#315e65"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#a6d7ce" stroke-opacity=".045" fill="none"/></pattern></defs>
+<rect width="1400" height="480" rx="18" fill="url(#bg)"/><rect width="1400" height="480" rx="18" fill="url(#grid)"/>
+<circle cx="1090" cy="234" r="225" fill="url(#halo)"/><circle cx="1090" cy="234" r="158" stroke="url(#rim)" stroke-width="2" fill="#0a121a"/><circle cx="1090" cy="234" r="181" stroke="#8ed8c6" stroke-opacity=".18" stroke-dasharray="2 11" fill="none"/><ellipse cx="1090" cy="234" rx="235" ry="96" transform="rotate(-30 1090 234)" fill="none" stroke="#92c7c2" stroke-opacity=".27"/>
+<path d="M1090 66v24M1090 378v24M922 234h24M1234 234h24" stroke="#b5eadc" stroke-width="1.5"/>
+<circle cx="1090" cy="234" r="112" stroke="#a3d2ca" stroke-opacity=".14" fill="none"/>
+<text x="1090" y="220" fill="#eaf1f1" font-size="30" text-anchor="middle" font-family="Arial, sans-serif" letter-spacing="7">LOOK</text><text x="1090" y="263" fill="#b5eadc" font-size="30" text-anchor="middle" font-family="Arial, sans-serif" letter-spacing="7">CLOSER</text>
+<circle cx="1268" cy="131" r="5" fill="#e6c79d"/><circle cx="907" cy="336" r="4" fill="#b5eadc"/>
+<path d="M65 62h30m-15-15v30" stroke="#b5eadc" stroke-width="1.5"/><text x="117" y="69" fill="#d9e7e6" font-family="Arial, sans-serif" font-size="22" letter-spacing="5">CSM LABWORKS</text>
+<text x="70" y="180" fill="#f1f5f6" font-family="Arial, sans-serif" font-weight="700" font-size="65" letter-spacing="-2">Follow the clues.</text><text x="70" y="257" fill="#b5eadc" font-family="Arial, sans-serif" font-weight="700" font-size="65" letter-spacing="-2">Challenge your thinking.</text>
+<text x="74" y="313" fill="#aabcc6" font-family="Arial, sans-serif" font-size="22">Learning through cryptographic investigation.</text>
+<path d="M74 367h600" stroke="#3b505b"/><text x="74" y="405" fill="#d6c19b" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">OBSERVE · QUESTION · DECODE · CONNECT</text>
+<text x="1250" y="434" text-anchor="end" fill="#a3b5bf" font-family="Arial, sans-serif" font-size="17">csmlabworks.com</text>
+</svg>

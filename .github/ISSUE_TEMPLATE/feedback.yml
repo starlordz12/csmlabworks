@@ -1,0 +1,17 @@
+name: Product or demo feedback
+description: Share a clear, spoiler-free observation.
+title: 'Feedback: '
+body:
+  - type: markdown
+    attributes:
+      value: 'Keep this public discussion free of game answers and personal information. Use the project email for sensitive reports.'
+  - type: textarea
+    attributes:
+      label: What did you notice?
+      description: Identify the public experience or demo interaction without revealing its solution.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What would make it clearer?
+      description: Explain the behavior or wording you expected.
