@@ -1,0 +1,34 @@
+Scope of the license
+
+The Software covered by the MIT License below is the HTML markup, CSS,
+and JavaScript implementation of the standalone Cipher Fieldnotes demo
+in index.html, style.css, app.mjs, and cipher.mjs in this directory.
+
+CSM Labworks reserves its names, logos, brand identifiers, artwork,
+screenshots, and original creative text, including material appearing
+in or alongside those files. No trademark rights are granted. The live
+investigations, stories, characters, clues, solutions, and production site
+source are outside this grant. The grant also excludes repository files
+outside the four files listed above.
+
+MIT License
+
+Copyright (c) 2026 CSM Labworks
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

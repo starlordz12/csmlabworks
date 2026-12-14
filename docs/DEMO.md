@@ -28,3 +28,7 @@ node tools/check.mjs
 ```
 
 Tests cover alphabet wraparound, case and punctuation, normalization of large and negative shifts, and reversible transforms. The repository checker verifies local documentation links and excludes operational material from the public package.
+
+## Reuse the demo code
+
+The four demo implementation files are available under the [MIT License](../demo/LICENSE). See the [repository's license and rights section](../README.md#license-and-rights) for what CSM Labworks reserves.

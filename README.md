@@ -126,6 +126,12 @@ The next work focuses on playtest feedback, clearer entry points, accessibility,
 | [Contributing](CONTRIBUTING.md) | Share useful, spoiler-free feedback. |
 | [Security](SECURITY.md) | Report a sensitive issue privately. |
 
+## License and rights
+
+The standalone Cipher Fieldnotes demo implementation in `demo/index.html`, `demo/style.css`, `demo/app.mjs`, and `demo/cipher.mjs` is available under the [MIT License](demo/LICENSE). It can be reused commercially. Include the copyright and permission notices in copies or substantial portions of the code.
+
+CSM Labworks reserves its names, logos, branding, artwork, screenshots, original creative writing, stories, characters, clues, and solutions. The grant covers only the specified demo implementation. It does not grant rights to the live games, the production site source, or other repository files.
+
 **Project contact:** [connor@csmlabworks.com](mailto:connor@csmlabworks.com)
 
 <sub>Cloudflare services are identified to describe the deployed architecture. No endorsement, program acceptance, or partnership is implied. The product name and visual identity belong to CSM Labworks.</sub>
